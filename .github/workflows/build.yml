@@ -16,7 +16,7 @@ jobs:
     - name: Setup vcpkg
       uses: lukka/run-vcpkg@v11
       with:
-        vcpkgGitCommitId: '2024.01.12'
+        vcpkgGitCommitId: 'd0785ca6bb4faef0c18f6d01ebf93790b429d54f'
 
     - name: Configure CMake
       run: cmake -B build -DCMAKE_TOOLCHAIN_FILE=${{ github.workspace }}/vcpkg/scripts/buildsystems/vcpkg.cmake
