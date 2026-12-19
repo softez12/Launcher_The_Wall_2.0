@@ -1,0 +1,20 @@
+cmake_minimum_required(VERSION 3.16)
+project(NYLauncher LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(NYLauncher WIN32
+    main.cpp ui.cpp updater.cpp injector.cpp
+)
+
+target_link_libraries(NYLauncher PRIVATE
+    winhttp urlmon psapi shlwapi bcrypt d3d11
+)
+
+target_compile_definitions(NYLauncher PRIVATE
+    UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX
+)
+
+find_package(imgui CONFIG REQUIRED)
+target_link_libraries(NYLauncher PRIVATE imgui::imgui)

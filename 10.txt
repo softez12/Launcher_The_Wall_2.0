@@ -1,0 +1,11 @@
+NYLauncher/
+├── CMakeLists.txt
+├── main.cpp
+├── ui.h
+├── ui.cpp
+├── updater.h
+├── updater.cpp
+├── injector.h
+├── injector.cpp
+├── manifest.json
+└── version.txt
