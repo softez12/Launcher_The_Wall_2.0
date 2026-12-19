@@ -13,13 +13,11 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v4
 
-    - name: Setup vcpkg
-      uses: lukka/run-vcpkg@v11
-      with:
-        vcpkgGitCommitId: 'd0785ca6bb4faef0c18f6d01ebf93790b429d54f'
+    - name: Fetch ImGui
+      run: git clone --depth 1 https://github.com/ocornut/imgui.git third_party/imgui
 
-    - name: Configure CMake
-      run: cmake -B build -DCMAKE_TOOLCHAIN_FILE=${{ github.workspace }}/vcpkg/scripts/buildsystems/vcpkg.cmake
+    - name: Configure CMake (x64)
+      run: cmake -B build -A x64
 
     - name: Build
       run: cmake --build build --config Release
