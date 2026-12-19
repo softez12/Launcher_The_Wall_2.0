@@ -1,4 +1,4 @@
-NYLauncher/
+Launcher_The_Wall_2.0/
 ├── CMakeLists.txt
 ├── main.cpp
 ├── ui.h
