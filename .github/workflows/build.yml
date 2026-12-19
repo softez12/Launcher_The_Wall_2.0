@@ -1,4 +1,4 @@
-name: Build Launcher_The_Wall_2.0
+name: Build NYLauncher
 
 on:
   push:
@@ -27,5 +27,5 @@ jobs:
     - name: Upload artifact
       uses: actions/upload-artifact@v4
       with:
-        name: Launcher_The_Wall_2.0-exe
-        path: build/Release/Launcher_The_Wall_2.0.exe
+        name: NYLauncher-exe
+        path: build/Release/NYLauncher.exe
